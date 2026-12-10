@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "3b85418eb8ab177e350c1ef6ee9d0192de403c8cd8e3f52c177cb4588cff7e32",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796633966.996563
+  },
+  "1828": {
+    "password": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3105183173",
+        "clan_id": "3105183173",
+        "count": 4,
+        "region": "ME",
+        "at": 1796633979.9678874
+      }
+    ],
+    "created": 1796633967.0637379
+  }
+}
